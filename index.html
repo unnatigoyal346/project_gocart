@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GOcart | Online Shopping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION BAR ===== -->
+  <header class="navbar">
+    <a href="index.html" class="logo">GO<span>cart</span> 🛒</a>
+    <form class="search">
+      <input type="search" placeholder="Search for products and brands" aria-label="Search">
+      <button type="submit">Search</button>
+    </form>
+    <nav class="actions">
+      <a href="login.html" class="login">Login</a>
+      <a href="wishlist.html">♡ Wishlist</a>
+      <a href="cart.html" class="cart">🛒 Cart <b>0</b></a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HERO BANNER ===== -->
+    <section class="hero">
+      <div>
+        <h1>New Year Sale: up to 60% off</h1>
+        <p>Phones, fashion, home essentials and more at prices worth celebrating.</p>
+        <a href="#products" class="btn">Shop the sale</a>
+      </div>
+      <img class="hero-img" src="images/hero.jpg" alt="Shopping">
+    </section>
+
+    <!-- ===== CATEGORIES ===== -->
+    <section class="box">
+      <h2>Shop by category</h2>
+      <div class="categories">
+        <a href="mobiles.html"><img alt="Mobiles" src="images/smartphone.jpg">Mobiles</a>
+        <a href="electronics.html"><img alt="Electronics" src="images/laptop.jpg">Electronics</a>
+        <a href="fashion.html"><img alt="Fashion" src="images/sunglasses.jpg">Fashion</a>
+        <a href="home.html"><img alt="Home" src="images/home.jpg">Home</a>
+        <a href="books.html"><img alt="Books" src="images/books.jpg">Books</a>
+        <a href="sports.html"><img alt="Sports" src="images/shoes.jpg">Sports</a>
+      </div>
+    </section>
+
+    <!-- ===== FEATURED PRODUCTS ===== -->
+    <section class="box" id="products">
+      <h2>Featured products</h2>
+      <div class="products">
+
+        <article class="card">
+          <a href="headphones-detail.html"><img alt="Wireless headphones" src="images/headphones.jpg"></a>
+          <h3><a href="headphones-detail.html">Wireless Headphones</a></h3>
+          <p class="rating">★ 4.4 <small>(2,310)</small></p>
+          <p class="price">₹1,499 <del>₹2,999</del> <em>50% off</em></p>
+          <a class="add" href="cart.html">Add to cart</a>
+          <a class="wish" href="wishlist.html">♡ Wishlist</a>
+        </article>
+
+        <article class="card">
+          <a href="smartphone-detail.html"><img alt="Smartphone" src="images/smartphone.jpg"></a>
+          <h3><a href="smartphone-detail.html">5G Smartphone</a></h3>
+          <p class="rating">★ 4.3 <small>(5,872)</small></p>
+          <p class="price">₹13,999 <del>₹17,499</del> <em>20% off</em></p>
+          <a class="add" href="cart.html">Add to cart</a>
+          <a class="wish" href="wishlist.html">♡ Wishlist</a>
+        </article>
+
+        <article class="card">
+          <a href="watch-detail.html"><img alt="Smart watch" src="images/watch.jpg"></a>
+          <h3><a href="watch-detail.html">Smart Watch</a></h3>
+          <p class="rating">★ 4.1 <small>(1,945)</small></p>
+          <p class="price">₹1,999 <del>₹4,999</del> <em>60% off</em></p>
+          <a class="add" href="cart.html">Add to cart</a>
+          <a class="wish" href="wishlist.html">♡ Wishlist</a>
+        </article>
+
+        <article class="card">
+          <a href="laptop-detail.html"><img alt="Laptop" src="images/laptop.jpg"></a>
+          <h3><a href="laptop-detail.html">Slim Laptop</a></h3>
+          <p class="rating">★ 4.5 <small>(860)</small></p>
+          <p class="price">₹44,999 <del>₹59,999</del> <em>25% off</em></p>
+          <a class="add" href="cart.html">Add to cart</a>
+          <a class="wish" href="wishlist.html">♡ Wishlist</a>
+        </article>
+
+        <article class="card">
+          <a href="shoes-detail.html"><img alt="Running shoes" src="images/shoes.jpg"></a>
+          <h3><a href="shoes-detail.html">Running Shoes</a></h3>
+          <p class="rating">★ 4.2 <small>(3,104)</small></p>
+          <p class="price">₹1,199 <del>₹1,999</del> <em>40% off</em></p>
+          <a class="add" href="cart.html">Add to cart</a>
+          <a class="wish" href="wishlist.html">♡ Wishlist</a>
+        </article>
+
+        <article class="card">
+          <a href="backpack-detail.html"><img alt="Backpack" src="images/backpack.jpg"></a>
+          <h3><a href="backpack-detail.html">Travel Backpack</a></h3>
+          <p class="rating">★ 4.0 <small>(1,276)</small></p>
+          <p class="price">₹899 <del>₹1,499</del> <em>40% off</em></p>
+          <a class="add" href="cart.html">Add to cart</a>
+          <a class="wish" href="wishlist.html">♡ Wishlist</a>
+        </article>
+
+        <article class="card">
+          <a href="camera-detail.html"><img alt="Camera" src="images/camera.jpg"></a>
+          <h3><a href="camera-detail.html">Digital Camera</a></h3>
+          <p class="rating">★ 4.6 <small>(642)</small></p>
+          <p class="price">₹27,999 <del>₹34,999</del> <em>20% off</em></p>
+          <a class="add" href="cart.html">Add to cart</a>
+          <a class="wish" href="wishlist.html">♡ Wishlist</a>
+        </article>
+
+        <article class="card">
+          <a href="sunglasses-detail.html"><img alt="Sunglasses" src="images/sunglasses.jpg"></a>
+          <h3><a href="sunglasses-detail.html">Classic Sunglasses</a></h3>
+          <p class="rating">★ 3.9 <small>(988)</small></p>
+          <p class="price">₹499 <del>₹1,249</del> <em>60% off</em></p>
+          <a class="add" href="cart.html">Add to cart</a>
+          <a class="wish" href="wishlist.html">♡ Wishlist</a>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div>
+      <h4>About Us</h4>
+      <p>GOcart is your friendly online store for everyday shopping at honest prices.</p>
+    </div>
+    <div>
+      <h4>Contact Us</h4>
+      <p>Email: support@gocart.example<br>Phone: +91 XXXXX XXXXX<br>Mon to Sat, 9 am to 6 pm</p>
+    </div>
+    <div>
+      <h4>Useful Links</h4>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="#">Returns policy</a>
+      <a href="#">Privacy policy</a>
+    </div>
+    <p class="copy">© 2026 GOcart. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
