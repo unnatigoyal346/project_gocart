@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign up | GOcart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION BAR ===== -->
+  <header class="navbar">
+    <a href="index.html" class="logo">GO<span>cart</span> 🛒</a>
+    <form class="search">
+      <input type="search" placeholder="Search for products and brands" aria-label="Search">
+      <button type="submit">Search</button>
+    </form>
+    <nav class="actions">
+      <a href="login.html" class="login">Login</a>
+      <a href="wishlist.html">♡ Wishlist</a>
+      <a href="cart.html" class="cart">🛒 Cart <b>0</b></a>
+    </nav>
+  </header>
+
+  <main>
+<section class="box auth">
+  <h1>Sign up</h1>
+  <form action="login.html">
+    <label>Full name <input type="text" required></label>
+    <label>Email <input type="email" required></label>
+    <label>Mobile number <input type="tel" pattern="[0-9]{10}" title="Enter 10 digits" required></label>
+    <label>Password <input type="password" minlength="8" required></label>
+    <button class="btn">Create account</button>
+  </form>
+  <p>Already have an account? <a href="login.html">Login</a></p>
+</section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div>
+      <h4>About Us</h4>
+      <p>GOcart is your friendly online store for everyday shopping at honest prices.</p>
+    </div>
+    <div>
+      <h4>Contact Us</h4>
+      <p>Email: support@gocart.example<br>Phone: +91 XXXXX XXXXX<br>Mon to Sat, 9 am to 6 pm</p>
+    </div>
+    <div>
+      <h4>Useful Links</h4>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="#">Returns policy</a>
+      <a href="#">Privacy policy</a>
+    </div>
+    <p class="copy">© 2026 GOcart. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
